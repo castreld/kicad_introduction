@@ -2140,7 +2140,7 @@
 		(uuid "0516f1d1-1ff9-4e82-bb2b-37b6a00e0aaa")
 	)
 	(junction
-		(at 171.45 110.49)
+		(at 175.26 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "34de4217-2a87-4d42-81ea-a6d38479647b")
@@ -2152,7 +2152,7 @@
 		(uuid "361d21e1-c7ee-4592-b4ff-8439a4373b42")
 	)
 	(junction
-		(at 171.45 105.41)
+		(at 175.26 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "569694b5-9b3f-4b2b-bea0-fb476578411a")
@@ -2164,7 +2164,7 @@
 		(uuid "5ea688bf-1959-4dfa-aa63-23ffa3948c67")
 	)
 	(junction
-		(at 170.18 87.63)
+		(at 173.99 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "783fa8a2-08d7-462f-a60b-a49866990bc8")
@@ -2176,7 +2176,7 @@
 		(uuid "bfb4d725-c87a-4944-b326-c8a9ca4cf64a")
 	)
 	(junction
-		(at 170.18 80.01)
+		(at 173.99 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d547903c-edd6-4e50-a79b-0764ba8c2310")
@@ -2307,7 +2307,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 82.55) (xy 170.18 82.55)
+			(xy 171.45 85.09) (xy 173.99 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2317,7 +2317,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 86.36) (xy 194.31 92.71)
+			(xy 198.12 88.9) (xy 198.12 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2337,7 +2337,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 72.39) (xy 194.31 72.39)
+			(xy 173.99 74.93) (xy 198.12 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2347,7 +2347,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 87.63) (xy 170.18 87.63)
+			(xy 171.45 90.17) (xy 173.99 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2357,7 +2357,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 85.09) (xy 170.18 85.09)
+			(xy 171.45 87.63) (xy 173.99 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2367,7 +2367,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 99.06) (xy 194.31 99.06)
+			(xy 175.26 101.6) (xy 198.12 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2377,7 +2377,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 99.06) (xy 194.31 104.14)
+			(xy 198.12 101.6) (xy 198.12 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2407,7 +2407,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 110.49) (xy 171.45 110.49)
+			(xy 173.99 113.03) (xy 175.26 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2417,7 +2417,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 92.71) (xy 170.18 92.71)
+			(xy 198.12 95.25) (xy 173.99 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2437,7 +2437,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 92.71) (xy 170.18 87.63)
+			(xy 173.99 95.25) (xy 173.99 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2457,7 +2457,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 107.95) (xy 171.45 107.95)
+			(xy 173.99 110.49) (xy 175.26 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2467,7 +2467,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 119.38) (xy 171.45 119.38)
+			(xy 198.12 121.92) (xy 175.26 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2487,7 +2487,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 105.41) (xy 171.45 99.06)
+			(xy 175.26 107.95) (xy 175.26 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2497,7 +2497,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 105.41) (xy 171.45 105.41)
+			(xy 172.72 107.95) (xy 175.26 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2507,7 +2507,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 72.39) (xy 194.31 78.74)
+			(xy 198.12 74.93) (xy 198.12 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2527,7 +2527,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 80.01) (xy 170.18 80.01)
+			(xy 171.45 82.55) (xy 173.99 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2537,7 +2537,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 119.38) (xy 171.45 110.49)
+			(xy 175.26 121.92) (xy 175.26 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2547,7 +2547,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 111.76) (xy 194.31 119.38)
+			(xy 198.12 114.3) (xy 198.12 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2557,7 +2557,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 80.01) (xy 170.18 72.39)
+			(xy 173.99 82.55) (xy 173.99 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2591,7 +2591,7 @@
 	)
 	(global_label "IO17"
 		(shape input)
-		(at 162.56 107.95 180)
+		(at 166.37 110.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2601,7 +2601,7 @@
 		)
 		(uuid "51b8d5ed-25d6-46fc-964e-1444f675ed3b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.2205 107.95 0)
+			(at 159.0305 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2663,7 +2663,7 @@
 	)
 	(global_label "IO19"
 		(shape input)
-		(at 167.64 82.55 180)
+		(at 171.45 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2673,7 +2673,7 @@
 		)
 		(uuid "64f707a9-1c83-4386-84e7-b2b1bd976b22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.3005 82.55 0)
+			(at 164.1105 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2687,7 +2687,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 170.18 110.49 180)
+		(at 173.99 113.03 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2697,7 +2697,7 @@
 		)
 		(uuid "65ec5947-2fca-40be-a1a9-a464383e064e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.3243 110.49 0)
+			(at 167.1343 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2759,7 +2759,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 167.64 87.63 180)
+		(at 171.45 90.17 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2769,7 +2769,7 @@
 		)
 		(uuid "d7246cd8-1cb0-4d3f-af9a-dc1250cfdc28")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.7843 87.63 0)
+			(at 164.5943 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2807,7 +2807,7 @@
 	)
 	(global_label "IO18"
 		(shape input)
-		(at 167.64 85.09 180)
+		(at 171.45 87.63 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2817,7 +2817,7 @@
 		)
 		(uuid "eb833757-f782-489d-bd42-a5ad28949e70")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.3005 85.09 0)
+			(at 164.1105 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2855,7 +2855,7 @@
 	)
 	(global_label "5V"
 		(shape input)
-		(at 168.91 105.41 180)
+		(at 172.72 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2865,7 +2865,7 @@
 		)
 		(uuid "ed0fb6b9-8591-47c1-882c-53519fe78cac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.6267 105.41 0)
+			(at 167.4367 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2879,7 +2879,7 @@
 	)
 	(global_label "3.3V"
 		(shape input)
-		(at 167.64 80.01 180)
+		(at 171.45 82.55 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2889,7 +2889,7 @@
 		)
 		(uuid "f403831b-d552-44be-8f96-d2d55ea78f76")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.5424 80.01 0)
+			(at 164.3524 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2903,7 +2903,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 175.26 82.55 0)
+		(at 179.07 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2914,7 +2914,7 @@
 		(fields_autoplaced yes)
 		(uuid "049be36d-7534-411a-a11c-8135aa695718")
 		(property "Reference" "J2"
-			(at 177.8 82.5499 0)
+			(at 181.61 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2925,7 +2925,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 177.8 85.0899 0)
+			(at 181.61 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2935,8 +2935,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 175.26 82.55 0)
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+			(at 179.07 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2947,7 +2947,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 82.55 0)
+			(at 179.07 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2958,7 +2958,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 175.26 82.55 0)
+			(at 179.07 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3068,7 +3068,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 194.31 107.95 0)
+		(at 198.12 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3079,7 +3079,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c19cea2-f1a3-46e4-bc5c-fb32dcd7db64")
 		(property "Reference" "C1"
-			(at 198.12 106.6799 0)
+			(at 201.93 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3090,7 +3090,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 198.12 109.2199 0)
+			(at 201.93 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3100,8 +3100,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 195.2752 111.76 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 199.0852 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3112,7 +3112,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 107.95 0)
+			(at 198.12 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3123,7 +3123,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 194.31 107.95 0)
+			(at 198.12 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3182,7 +3182,6 @@
 		)
 		(property "Footprint" "ESP32-DEVKITC-32D:MODULE_ESP32-DEVKITC-32D"
 			(at 120.65 97.79 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3496,7 +3495,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 194.31 82.55 0)
+		(at 198.12 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3507,7 +3506,7 @@
 		(fields_autoplaced yes)
 		(uuid "67a17446-9ff0-4594-9085-23966c4ea4e7")
 		(property "Reference" "C2"
-			(at 198.12 81.2799 0)
+			(at 201.93 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3518,7 +3517,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 198.12 83.8199 0)
+			(at 201.93 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3528,8 +3527,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 195.2752 86.36 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 199.0852 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3540,7 +3539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 82.55 0)
+			(at 198.12 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3551,7 +3550,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 194.31 82.55 0)
+			(at 198.12 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3578,7 +3577,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 176.53 107.95 0)
+		(at 180.34 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3588,7 +3587,7 @@
 		(dnp no)
 		(uuid "67b1ef73-9401-4a8b-88df-3e1fb8726c15")
 		(property "Reference" "J1"
-			(at 184.658 109.22 0)
+			(at 188.468 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3598,7 +3597,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 184.912 106.68 0)
+			(at 188.722 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3607,8 +3606,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 176.53 107.95 0)
+		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical"
+			(at 180.34 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3619,7 +3618,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 107.95 0)
+			(at 180.34 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3630,7 +3629,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 176.53 107.95 0)
+			(at 180.34 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3975,7 +3974,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 166.37 107.95 90)
+		(at 170.18 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3985,7 +3984,7 @@
 		(dnp no)
 		(uuid "c66a5c95-91f2-4348-8c66-15bb0d58d901")
 		(property "Reference" "R1"
-			(at 166.37 100.838 90)
+			(at 170.18 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3995,7 +3994,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 166.37 102.87 90)
+			(at 170.18 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4004,8 +4003,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 166.37 109.728 90)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 170.18 112.268 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4016,7 +4015,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 107.95 0)
+			(at 170.18 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4027,7 +4026,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 166.37 107.95 0)
+			(at 170.18 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
